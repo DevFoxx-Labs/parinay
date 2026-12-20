@@ -1,0 +1,33 @@
+{
+  "slug": "cookies",
+  "version": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "draft": true,
+  "en": {
+    "title": "Cookie & Storage Policy",
+    "summary": "VivahPatra sets no cookies and uses no trackers. It stores only your own work in your browser so the studio can function.",
+    "sections": [
+      {
+        "heading": "1. Cookies",
+        "body": [
+          "VivahPatra does not set any cookies. There are no analytics, advertising, social-media or session-recording tools, so there is no cookie banner to accept."
+        ]
+      },
+      {
+        "heading": "2. Browser storage we use (strictly necessary)",
+        "body": [
+          "vp.draft.v1 — your current biodata draft (details + design). Kept until you delete it.",
+          "vp.designs.v1 — the versions you saved in My Designs. Kept until you delete them.",
+          "vp.photos.v1 — your photos, re-encoded on your device without location metadata. Kept until you delete them.",
+          "These keys live only in your browser's localStorage and are never sent to our servers. They are needed for the studio to work, so they need no consent; you can remove them any time with \"Clear all my data\"."
+        ]
+      },
+      {
+        "heading": "3. Changes",
+        "body": [
+          "If we ever add optional cookies or trackers, they will stay off until you accept them in a banner that offers \"Reject all\" with the same prominence as \"Accept all\", and this policy will list each one first."
+        ]
+      }
+    ]
+  }
+}

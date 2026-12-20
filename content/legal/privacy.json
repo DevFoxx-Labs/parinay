@@ -1,0 +1,147 @@
+{
+  "slug": "privacy",
+  "version": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "draft": true,
+  "en": {
+    "title": "Privacy Notice",
+    "summary": "VivahPatra keeps your biodata on your own device. We do not receive, store or sell your personal details.",
+    "sections": [
+      {
+        "heading": "1. Who we are",
+        "body": [
+          "VivahPatra (\"we\") is operated by {{companyName}}, {{companyAddress}}. For the purposes of the Digital Personal Data Protection Act, 2023 we are the Data Fiduciary for any personal data we process.",
+          "Contact: {{supportEmail}}."
+        ]
+      },
+      {
+        "heading": "2. The short version",
+        "body": [
+          "In this version of VivahPatra everything you type and the photo you add stay in your browser's storage on your device. They are not sent to our servers or to anyone else.",
+          "We do not use analytics, advertising, tracking pixels, session recording or chat widgets. We do not create accounts.",
+          "When you download a PDF, your browser creates it on your device. When you share a design link, the link contains only design settings (theme, colours, fonts and similar) — never your name, photo or details."
+        ]
+      },
+      {
+        "heading": "3. What personal data the app handles and why",
+        "body": [
+          "Biodata details you choose to enter — name, date of birth, height, location, education, profession, income, family details, lifestyle, horoscope details, partner preferences and contact details — only to show them on your biodata and let you export it.",
+          "Your photo — only to place it on your biodata. Before saving, the app re-encodes the photo on your device, which removes hidden metadata such as GPS location.",
+          "Optional fields such as religion, community, complexion and horoscope details are never required. Leave them empty and they will not appear.",
+          "Details about other people (for example your parents or siblings): please add only what your family is comfortable sharing."
+        ]
+      },
+      {
+        "heading": "4. Legal basis",
+        "body": [
+          "Because your biodata never leaves your device, we do not process it on our side. Using the app on your device is your own choice; you can stop at any time and delete everything (see section 7)."
+        ]
+      },
+      {
+        "heading": "5. Storage on your device and retention",
+        "body": [
+          "The app uses your browser's local storage (see the Cookie & Storage Policy for every key). Your draft, saved versions and photos stay until you delete them, clear your browser data or use \"Clear all my data\".",
+          "Our web server keeps standard technical logs (IP address, time, page requested, browser type) for up to 30 days for security and to keep the service running. These logs do not contain your biodata."
+        ]
+      },
+      {
+        "heading": "6. Processors and transfers",
+        "body": [
+          "Our hosting provider serves the website. Fonts are self-hosted, so your browser does not contact Google Fonts or any other third party.",
+          "Because biodata stays on your device, it is not transferred to any other country by us."
+        ]
+      },
+      {
+        "heading": "7. Your rights and choices",
+        "body": [
+          "You can see, correct and delete everything at any time inside the app. \"Clear all my data\" (footer and My Designs) removes all drafts, versions and photos from this device immediately.",
+          "Under the DPDP Act you have the right to access, correction and erasure, to nominate another person, and to grievance redressal. Since we do not hold your biodata, most requests are fulfilled by the in-app controls; for anything else contact our Grievance Officer."
+        ]
+      },
+      {
+        "heading": "8. Grievance Officer",
+        "body": [
+          "{{grievanceOfficerName}} · {{grievanceOfficerEmail}} · {{grievanceOfficerPhone}}.",
+          "We acknowledge every complaint within {{grievanceAckHours}} hours and aim to resolve it within {{grievanceResolveDays}} days. If you are not satisfied, you may complain to the Data Protection Board of India."
+        ]
+      },
+      {
+        "heading": "9. Children",
+        "body": [
+          "VivahPatra is meant for adults (18+) creating a marriage biodata for themselves or a family member. We do not knowingly process children's data and we do no tracking of any user."
+        ]
+      },
+      {
+        "heading": "10. Security and breaches",
+        "body": [
+          "The website is served only over HTTPS with strict security headers and loads no third-party scripts. Anyone with access to your device and browser can see data stored in it, so use \"Clear all my data\" on shared devices.",
+          "If a personal-data breach affecting our systems happens, we will inform the Data Protection Board of India and affected users without delay, as the DPDP Rules require."
+        ]
+      },
+      {
+        "heading": "11. Changes to this notice",
+        "body": [
+          "If we add features that send data to our servers (for example accounts or cloud saving), we will update this notice first and ask for your consent where required. The version date at the top always shows the current version."
+        ]
+      }
+    ]
+  },
+  "hi": {
+    "title": "गोपनीयता सूचना",
+    "summary": "विवाहपत्र आपका बायोडाटा आपके अपने डिवाइस पर ही रखता है। हम आपकी निजी जानकारी न तो प्राप्त करते हैं, न संग्रहित करते हैं, न बेचते हैं।",
+    "sections": [
+      {
+        "heading": "1. हम कौन हैं",
+        "body": [
+          "विवाहपत्र का संचालन {{companyName}}, {{companyAddress}} द्वारा किया जाता है। डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 के अनुसार हम डेटा फ़िड्यूशियरी हैं।",
+          "संपर्क: {{supportEmail}}।"
+        ]
+      },
+      {
+        "heading": "2. संक्षेप में",
+        "body": [
+          "इस संस्करण में आप जो भी लिखते हैं और जो फ़ोटो जोड़ते हैं, वह आपके ब्राउज़र के स्टोरेज में आपके डिवाइस पर ही रहता है। यह हमारे सर्वर या किसी और को नहीं भेजा जाता।",
+          "हम कोई एनालिटिक्स, विज्ञापन, ट्रैकिंग पिक्सेल, सेशन रिकॉर्डिंग या चैट विजेट उपयोग नहीं करते। कोई अकाउंट नहीं बनाया जाता।",
+          "PDF डाउनलोड करने पर आपका ब्राउज़र उसे आपके डिवाइस पर ही बनाता है। डिज़ाइन लिंक शेयर करने पर लिंक में केवल डिज़ाइन सेटिंग्स होती हैं — आपका नाम, फ़ोटो या विवरण कभी नहीं।"
+        ]
+      },
+      {
+        "heading": "3. कौन-सी जानकारी और क्यों",
+        "body": [
+          "आपके द्वारा भरा गया बायोडाटा विवरण — केवल उसे आपके बायोडाटा पर दिखाने और एक्सपोर्ट करने के लिए।",
+          "आपकी फ़ोटो — केवल बायोडाटा पर लगाने के लिए। सेव करने से पहले ऐप फ़ोटो को आपके डिवाइस पर दोबारा एन्कोड करता है, जिससे GPS लोकेशन जैसी छिपी जानकारी हट जाती है।",
+          "धर्म, समुदाय, वर्ण और कुंडली जैसे विवरण वैकल्पिक हैं। खाली छोड़ने पर वे बायोडाटा पर नहीं दिखेंगे।",
+          "परिवार के अन्य सदस्यों के बारे में केवल उतनी ही जानकारी जोड़ें जितनी साझा करने में आपका परिवार सहज हो।"
+        ]
+      },
+      {
+        "heading": "4. आपके डिवाइस पर स्टोरेज और अवधि",
+        "body": [
+          "आपका ड्राफ़्ट, सेव किए गए संस्करण और फ़ोटो तब तक रहते हैं जब तक आप उन्हें हटा न दें, ब्राउज़र डेटा साफ़ न करें या \"मेरा सारा डेटा हटाएँ\" न चुनें।",
+          "हमारा वेब सर्वर सुरक्षा के लिए अधिकतम 30 दिनों तक सामान्य तकनीकी लॉग (IP पता, समय, पेज, ब्राउज़र) रखता है। इनमें आपका बायोडाटा नहीं होता।"
+        ]
+      },
+      {
+        "heading": "5. आपके अधिकार",
+        "body": [
+          "आप ऐप के अंदर कभी भी सब कुछ देख, सुधार और हटा सकते हैं। DPDP अधिनियम के तहत आपको जानकारी प्राप्त करने, सुधार, मिटाने, नामांकन और शिकायत निवारण का अधिकार है।"
+        ]
+      },
+      {
+        "heading": "6. शिकायत अधिकारी",
+        "body": [
+          "{{grievanceOfficerName}} · {{grievanceOfficerEmail}} · {{grievanceOfficerPhone}}।",
+          "हम हर शिकायत की पावती {{grievanceAckHours}} घंटों में देते हैं और {{grievanceResolveDays}} दिनों में समाधान का प्रयास करते हैं। संतुष्ट न होने पर आप भारतीय डेटा संरक्षण बोर्ड में शिकायत कर सकते हैं।"
+        ]
+      },
+      {
+        "heading": "7. बच्चे, सुरक्षा और बदलाव",
+        "body": [
+          "विवाहपत्र वयस्कों (18+) के लिए है। वेबसाइट केवल HTTPS पर चलती है और कोई थर्ड-पार्टी स्क्रिप्ट नहीं लोड करती। साझा डिवाइस पर \"मेरा सारा डेटा हटाएँ\" का उपयोग करें।",
+          "डेटा उल्लंघन होने पर हम भारतीय डेटा संरक्षण बोर्ड और प्रभावित उपयोगकर्ताओं को बिना देरी सूचित करेंगे। सर्वर पर डेटा भेजने वाली कोई सुविधा जोड़ने से पहले हम यह सूचना अपडेट करेंगे और आवश्यकता होने पर आपकी सहमति लेंगे।",
+          "किसी भी अंतर की स्थिति में अंग्रेज़ी संस्करण मान्य होगा।"
+        ]
+      }
+    ]
+  }
+}

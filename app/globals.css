@@ -1,26 +1,110 @@
 @import "tailwindcss";
 
+/* VivahPatra app chrome — ivory, burgundy and gold. The biodata document has its own tokens (--bd-*). */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: light;
+  --ui-bg: #fbf6ee;
+  --ui-surface: #fffdf9;
+  --ui-surface-2: #f8f0e3;
+  --ui-border: #eadfcb;
+  --ui-border-strong: #d9c7a6;
+  --ui-text: #2b1d17;
+  --ui-muted: #6f5a4b;
+  --ui-primary: #7e1a35;
+  --ui-primary-hover: #66132a;
+  --ui-primary-soft: #f6e2e6;
+  --ui-gold: #c59a3e;
+  --ui-gold-dark: #8a6514;
+  --ui-gold-soft: #f6ead0;
+  --ui-success: #2f7a4a;
+  --ui-warn: #9a5b00;
+  --ui-warn-soft: #fff3dc;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-ui-bg: var(--ui-bg);
+  --color-ui-surface: var(--ui-surface);
+  --color-ui-surface-2: var(--ui-surface-2);
+  --color-ui-border: var(--ui-border);
+  --color-ui-border-strong: var(--ui-border-strong);
+  --color-ui-text: var(--ui-text);
+  --color-ui-muted: var(--ui-muted);
+  --color-ui-primary: var(--ui-primary);
+  --color-ui-primary-hover: var(--ui-primary-hover);
+  --color-ui-primary-soft: var(--ui-primary-soft);
+  --color-ui-gold: var(--ui-gold);
+  --color-ui-gold-dark: var(--ui-gold-dark);
+  --color-ui-gold-soft: var(--ui-gold-soft);
+  --color-ui-success: var(--ui-success);
+  --color-ui-warn: var(--ui-warn);
+  --color-ui-warn-soft: var(--ui-warn-soft);
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-playfair), Georgia, serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  background: var(--ui-bg);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--ui-bg);
+  color: var(--ui-text);
+  font-family: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 2px solid var(--ui-primary);
+  outline-offset: 2px;
+}
+
+/* thin, warm scrollbars inside panels */
+.ui-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--ui-border-strong) transparent;
+}
+
+/* header brand band */
+.ui-brandbar {
+  background:
+    radial-gradient(120% 140% at 0% 0%, rgb(197 154 62 / 0.28), transparent 45%),
+    linear-gradient(90deg, #5e1027, #7e1a35 45%, #6a1530);
+}
+
+dialog::backdrop {
+  background: rgb(43 29 23 / 0.45);
+  backdrop-filter: blur(2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ---------------------------------------------------------------- print: only the biodata pages */
+#vp-print-root {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+  html,
+  body {
+    background: #fff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  body.vp-printing > *:not(#vp-print-root) {
+    display: none !important;
+  }
+  body.vp-printing #vp-print-root {
+    display: block !important;
+  }
 }

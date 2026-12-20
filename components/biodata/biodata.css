@@ -1,0 +1,250 @@
+/* Biodata document — A4 at 96 dpi = 794 × 1123 CSS px. All colours come from --bd-* variables. */
+
+.bd-page {
+  position: relative;
+  width: 794px;
+  height: 1123px;
+  overflow: hidden;
+  background: var(--bd-pageBg);
+  color: var(--bd-text);
+  font-family: var(--bd-font-body);
+  font-size: calc(13.5px * var(--bd-body-scale, 1));
+  line-height: 1.45;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  isolation: isolate;
+  text-rendering: optimizeLegibility;
+}
+
+.bd-surface,
+.bd-pattern,
+.bd-art {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.bd-pattern {
+  background-image: var(--bd-pattern-image);
+  background-size: var(--bd-pattern-size) var(--bd-pattern-size);
+  opacity: var(--bd-pattern-opacity);
+}
+.bd-art { z-index: 2; overflow: visible; }
+
+.bd-content {
+  position: absolute;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* SVG paint classes */
+.bd-line { fill: none; stroke: var(--bd-border); }
+.bd-line-orn { fill: none; stroke: var(--bd-ornament); }
+.bd-fill-orn { fill: var(--bd-ornament); }
+.bd-fill-acc { fill: var(--bd-accent); }
+.bd-fill-page { fill: var(--bd-pageBg); }
+.bd-fill-head { fill: var(--bd-heading); }
+
+/* ---------------------------------------------------------------- header */
+.bd-invocation {
+  text-align: center;
+  font-family: var(--bd-font-heading);
+  color: var(--bd-accent);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+}
+.bd-doc-title {
+  font-family: var(--bd-font-script);
+  color: var(--bd-heading);
+  font-size: calc(32px * var(--bd-heading-scale, 1));
+  line-height: 1.1;
+  text-align: center;
+}
+.bd-name {
+  font-family: var(--bd-font-heading);
+  color: var(--bd-heading);
+  font-weight: 700;
+  font-size: calc(40px * var(--bd-heading-scale, 1));
+  line-height: 1.08;
+  letter-spacing: -0.005em;
+  overflow-wrap: anywhere;
+}
+.bd-tagline {
+  font-family: var(--bd-font-heading);
+  font-style: italic;
+  color: var(--bd-secondaryText);
+  font-size: calc(15px * var(--bd-body-scale, 1));
+  line-height: 1.4;
+}
+.bd-kicker {
+  font-family: var(--bd-font-body);
+  text-transform: uppercase;
+  letter-spacing: 0.28em;
+  font-size: 11px;
+  color: var(--bd-accent);
+  font-weight: 600;
+}
+
+/* ---------------------------------------------------------------- sections */
+.bd-section {
+  position: relative;
+  break-inside: avoid;
+  --bd-gap: 6px;
+  --bd-pad: 0px;
+}
+.bd-section[data-spacing="compact"] { --bd-gap: 3px; }
+.bd-section[data-spacing="spacious"] { --bd-gap: 9px; }
+.bd-section[data-bg="card"] {
+  background: color-mix(in srgb, var(--bd-cardBg) 88%, transparent);
+  border: 1px solid color-mix(in srgb, var(--bd-border) 55%, transparent);
+  --bd-pad: 12px;
+  padding: var(--bd-pad) calc(var(--bd-pad) + 2px);
+}
+.bd-section[data-bg="tint"] {
+  background: color-mix(in srgb, var(--bd-accent) 7%, var(--bd-cardBg));
+  --bd-pad: 12px;
+  padding: var(--bd-pad) calc(var(--bd-pad) + 2px);
+}
+.bd-section[data-corners="rounded"],
+.bd-section[data-corners="ornamental"] { border-radius: 12px; }
+
+.bd-section[data-variant="accent"] {
+  --bd-text: var(--bd-onAccent);
+  --bd-heading: var(--bd-onAccent);
+  --bd-secondaryText: color-mix(in srgb, var(--bd-onAccent) 78%, var(--bd-accent));
+  --bd-sectionHeadingBg: color-mix(in srgb, var(--bd-onAccent) 14%, var(--bd-accent));
+  --bd-sectionHeadingText: var(--bd-onAccent);
+  background: var(--bd-accent);
+  border: 1px solid var(--bd-ornament);
+  box-shadow: inset 0 0 0 4px var(--bd-accent), inset 0 0 0 5px color-mix(in srgb, var(--bd-ornament) 70%, transparent);
+  --bd-pad: 16px;
+  padding: var(--bd-pad) 18px;
+  color: var(--bd-text);
+}
+
+.bd-sec-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--bd-font-heading);
+  color: var(--bd-heading);
+  font-weight: 700;
+  font-size: calc(17px * var(--bd-heading-scale, 1));
+  line-height: 1.2;
+  margin-bottom: calc(var(--bd-gap) + 4px);
+}
+.bd-sec-head .bd-sec-icon { color: var(--bd-accent); flex: none; }
+.bd-section[data-variant="accent"] .bd-sec-icon { color: var(--bd-ornament); }
+
+.bd-sec-head[data-style="underline"] {
+  padding-bottom: 5px;
+  border-bottom: 1px solid color-mix(in srgb, var(--bd-border) 80%, transparent);
+  position: relative;
+}
+.bd-sec-head[data-style="underline"]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 44px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--bd-accent);
+}
+.bd-sec-head[data-style="strip"] {
+  background: var(--bd-sectionHeadingBg);
+  color: var(--bd-sectionHeadingText);
+  padding: 6px 12px;
+  margin-left: calc(var(--bd-pad) * -1 - 2px);
+  margin-right: calc(var(--bd-pad) * -1 - 2px);
+  margin-top: calc(var(--bd-pad) * -1);
+}
+.bd-section:not([data-bg="transparent"]) .bd-sec-head[data-style="strip"] { border-radius: inherit; border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+.bd-section[data-bg="transparent"]:not([data-variant="accent"]) .bd-sec-head[data-style="strip"] { margin-left: 0; margin-right: 0; margin-top: 0; border-radius: 4px; }
+.bd-sec-head[data-style="strip"] .bd-sec-icon { color: inherit; }
+.bd-sec-head[data-style="ornamental"] { justify-content: flex-start; }
+.bd-sec-head[data-style="ornamental"] .bd-sec-rule {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(90deg, var(--bd-ornament), transparent);
+  margin-left: 4px;
+}
+
+.bd-rows { display: grid; row-gap: var(--bd-gap); }
+.bd-rows[data-layout="label-value"] .bd-row {
+  display: grid;
+  grid-template-columns: minmax(92px, 42%) 1fr;
+  align-items: baseline;
+}
+.bd-rows[data-layout="label-value"] .bd-label {
+  display: flex;
+  justify-content: space-between;
+  gap: 4px;
+  padding-right: 10px;
+}
+.bd-rows[data-layout="label-value"] .bd-label::after { content: ":"; }
+.bd-rows[data-layout="two-column"] { grid-template-columns: 1fr 1fr; column-gap: 14px; }
+.bd-rows[data-layout="two-column"] .bd-row { display: flex; flex-direction: column; }
+.bd-rows[data-layout="two-column"] .bd-row[data-long="true"] { grid-column: 1 / -1; }
+.bd-rows[data-layout="two-column"] .bd-label {
+  font-size: 0.78em;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.bd-rows[data-layout="icon-value"] .bd-row {
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  column-gap: 8px;
+  align-items: start;
+}
+.bd-rows[data-layout="icon-value"] .bd-row-icon { color: var(--bd-accent); margin-top: 1px; }
+.bd-section[data-variant="accent"] .bd-row-icon { color: var(--bd-ornament); }
+.bd-rows[data-layout="icon-value"] .bd-label { font-size: 0.82em; display: block; }
+
+.bd-label { color: var(--bd-secondaryText); font-size: 0.94em; }
+.bd-value { color: var(--bd-text); font-weight: 500; overflow-wrap: anywhere; }
+.bd-row[data-long="true"] .bd-value { font-weight: 400; }
+.bd-para { color: var(--bd-text); overflow-wrap: anywhere; }
+
+.bd-corner-gem {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  background: var(--bd-ornament);
+  transform: rotate(45deg);
+}
+
+/* dividers between sections */
+.bd-divider { flex: none; display: flex; align-items: center; justify-content: center; color: var(--bd-ornament); }
+.bd-divider[data-kind="solid"] { height: 1px; background: color-mix(in srgb, var(--bd-border) 70%, transparent); }
+.bd-divider[data-kind="double"] { height: 4px; border-top: 1px solid var(--bd-border); border-bottom: 1px solid var(--bd-border); }
+.bd-divider[data-kind="dotted"] { height: 0; border-top: 2px dotted color-mix(in srgb, var(--bd-border) 90%, transparent); }
+
+/* photo */
+.bd-photo { position: relative; flex: none; }
+.bd-photo-inner {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--bd-accent) 18%, var(--bd-cardBg)), color-mix(in srgb, var(--bd-ornament) 22%, var(--bd-cardBg)));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.bd-photo-inner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.bd-monogram {
+  font-family: var(--bd-font-heading);
+  color: var(--bd-heading);
+  opacity: 0.75;
+  font-weight: 600;
+}
+
+/* ghost (sample) text while the user's profile is empty */
+.bd-page[data-ghost="true"] .bd-content { opacity: 0.55; }
+
+@media print {
+  .bd-page { width: 210mm; height: 297mm; break-after: page; }
+  .bd-page:last-child { break-after: auto; }
+  .bd-page[data-ghost="true"] .bd-content { opacity: 1; }
+}

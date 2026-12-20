@@ -1,0 +1,62 @@
+{
+  "slug": "terms",
+  "version": "2026-12-19",
+  "last_updated": "2026-12-19",
+  "draft": true,
+  "en": {
+    "title": "Terms of Service",
+    "summary": "The rules for using VivahPatra's biodata design studio.",
+    "sections": [
+      {
+        "heading": "1. About these terms",
+        "body": [
+          "These terms are an agreement between you and {{companyName}}, {{companyAddress}}, the operator of VivahPatra. By using the studio you agree to them and to our Privacy Notice."
+        ]
+      },
+      {
+        "heading": "2. Who may use VivahPatra",
+        "body": [
+          "You must be 18 or older. You may create a biodata for yourself, or for a family member with their knowledge and agreement."
+        ]
+      },
+      {
+        "heading": "3. Your content",
+        "body": [
+          "You own the details and photos you add. You are responsible for making sure they are true and that you have the right to use them, including details about other family members.",
+          "Do not use VivahPatra to impersonate anyone, to mislead, or to create content that is unlawful, hateful or discriminatory."
+        ]
+      },
+      {
+        "heading": "4. Designs and artwork",
+        "body": [
+          "The themes, borders, patterns and other design elements are provided for you to make personal biodata documents. You may print and share the documents you create. You may not resell or redistribute the design elements themselves."
+        ]
+      },
+      {
+        "heading": "5. Service and storage",
+        "body": [
+          "The studio stores your work in your own browser. Clearing browser data, using private browsing or changing device may remove it. Keep a downloaded PDF of anything important.",
+          "VivahPatra is currently free. We may change or discontinue features; if we ever introduce paid features, they will come with their own pricing and refund terms."
+        ]
+      },
+      {
+        "heading": "6. No matchmaking or verification",
+        "body": [
+          "VivahPatra is a design tool. We do not verify any biodata, introduce people or arrange marriages. Please verify details independently before taking decisions."
+        ]
+      },
+      {
+        "heading": "7. Liability",
+        "body": [
+          "The studio is provided \"as is\". To the extent permitted by law, we are not liable for indirect losses or for decisions made on the basis of a biodata created with the tool."
+        ]
+      },
+      {
+        "heading": "8. Law and grievances",
+        "body": [
+          "These terms are governed by the laws of India. Complaints: {{grievanceOfficerName}}, {{grievanceOfficerEmail}}. We acknowledge within {{grievanceAckHours}} hours and aim to resolve within {{grievanceResolveDays}} days."
+        ]
+      }
+    ]
+  }
+}
